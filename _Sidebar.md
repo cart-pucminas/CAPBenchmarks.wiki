@@ -1,0 +1,7 @@
+- [FAST Kernel](https://github.com/cart-pucminas/CAPBenchmarks/wiki/FAST)
+- [FN Kernel](https://github.com/cart-pucminas/CAPBenchmarks/wiki/FN)
+- [GF Kernel](https://github.com/cart-pucminas/CAPBenchmarks/wiki/GF)
+- [IS Kernel](https://github.com/cart-pucminas/CAPBenchmarks/wiki/IS)
+- [KM Kernel](https://github.com/cart-pucminas/CAPBenchmarks/wiki/KM)
+- [LU Kernel](https://github.com/cart-pucminas/CAPBenchmarks/wiki/LU)
+- [TSP Kernel](https://github.com/cart-pucminas/CAPBenchmarks/wiki/TSP)
