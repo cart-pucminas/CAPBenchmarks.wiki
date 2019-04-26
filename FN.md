@@ -1,0 +1,3 @@
+In number theory, two natural numbers are friendly if they share the same abundance. For a given number n, we could define its abundance as the ratio between the sum of divisors of n and n itself. The parallel pattern used in FN implementation is MapReduce.
+
+The MPPA-256 implementation uses a master/slave approach. Since every processing task for FN can be executed independently, we split the number interval in sets of equal size in the master process and distribute them among balanced, causing a regular task load in the slave process. The abundance results are sent back to the master process, which then performs abundance comparisons using the 4 I/O clusters. This computation is not overwhelmed by the NoC use or memory access, being exclusively CPU-bound.
